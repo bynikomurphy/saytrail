@@ -387,7 +387,7 @@ function accountability() {
           ? 'Finish one session today to keep your streak.'
           : 'Complete a session to start your streak.'
   const challenge =
-    `I practiced on ${days} of the last 7 days in Saytrail. Join me for a 5-day challenge this week! https://krakonjac300-pixel.github.io/saytrail/` +
+    `I practiced on ${days} of the last 7 days in Saytrail. Join me for a 5-day challenge this week! https://bynikomurphy.github.io/saytrail/` +
     (flags[c.id] ? '#placement-' + c.id : '')
   dialog(
     'Your streak',
@@ -759,7 +759,7 @@ function settings() {
     'Learning settings',
     `${voiceSummary()}${web ? web.installGuide : ''}${feedbackSettings()}<h3>Daily goal</h3><p>One finished lesson or practice session counts once. Your streak needs one session per day.</p><div class="actions goals">${[1, 2, 3, 5].map((n) => btn('goal:' + n, plural(n, 'lesson'), n === p.goal ? 'selected' : 'outline')).join('')}</div>
 
- <h3>Your data</h3><small>Saytrail 1.8.0 · ${c.units.length} ${c.name} lessons</small><p>Move placement, completed sessions and bookmarks between devices with a JSON backup. Your reminders, audio clips and voice choices stay on this device.</p>${btn('export', icon('download', 18) + ' Export progress', 'outline')} ${btn('restore', 'Import backup', 'outline')}<p role="status" id="fileStatus"></p> ${btn('reminders', 'Reminders', 'outline')}`,
+ <h3>Your data</h3><small>Saytrail 1.8.1 · ${c.units.length} ${c.name} lessons</small><p>Move placement, completed sessions and bookmarks between devices with a JSON backup. Your reminders, audio clips and voice choices stay on this device.</p>${btn('export', icon('download', 18) + ' Export progress', 'outline')} ${btn('restore', 'Import backup', 'outline')}<p role="status" id="fileStatus"></p> ${btn('reminders', 'Reminders', 'outline')}`,
   )
 }
 function reminders() {

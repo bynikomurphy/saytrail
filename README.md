@@ -10,7 +10,7 @@ Slovenian includes 493 lessons. The [28-week learning plan](COURSE.md) has 140 g
 
 ## Find your starting point
 
-[Open German placement](https://krakonjac300-pixel.github.io/saytrail/#placement-de) or choose a course and tap the placement card on **Today** or **Practice**. The flame at the top opens your streak details.
+[Open German placement](https://bynikomurphy.github.io/saytrail/#placement-de) or choose a course and tap the placement card on **Today** or **Practice**. The flame at the top opens your streak details.
 
 German has up to six rounds, each with three multiple-choice questions and two written answers. Four correct answers unlock the next round. The first round below that threshold sets your suggested entry point. If you clear every round, start with diplomatic disagreement. Review missed answers before choosing **Use this starting point**. Closing the preview keeps your current plan.
 
@@ -33,11 +33,11 @@ Each course has a plan. The 5,245 stages in the full package cover all lessons o
 * **Progress** shows practice days, lessons, checks and first-try accuracy for the last seven days in the selected course. Compare your first conversation with the follow-up. Saytrail saves the score and session details. It discards the chat text.
 * **Settings > Export progress** saves your sessions and bookmarks to a private JSON file. On a second device, select **Import backup** and confirm the preview. The app skips duplicate session IDs, keeps existing bookmarks and leaves reminders and voice settings alone. The transfer limit is 8 MB. Keep the file private and make a backup before uninstalling.
 
-[Open Saytrail](https://krakonjac300-pixel.github.io/saytrail/) · [Download for Android](https://github.com/krakonjac300-pixel/saytrail/releases/latest/download/Saytrail.apk) · [Releases and checksums](https://github.com/krakonjac300-pixel/saytrail/releases)
+[Open Saytrail](https://bynikomurphy.github.io/saytrail/) · [Download for Android](https://github.com/bynikomurphy/saytrail/releases/latest/download/Saytrail.apk) · [Releases and checksums](https://github.com/bynikomurphy/saytrail/releases)
 
 ## iPhone and iPad
 
-1. Open [Saytrail](https://krakonjac300-pixel.github.io/saytrail/) in Safari.
+1. Open [Saytrail](https://bynikomurphy.github.io/saytrail/) in Safari.
 2. Tap Share, then Add to Home Screen. Turn on Open as Web App if offered, then tap Add. See [Apple’s installation guide](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/27/ios/27).
 3. Launch Saytrail from its new icon while connected. Allow the lessons to download before going offline. Start your practice in the installed app because Safari and the installed copy can have separate storage.
 
@@ -45,7 +45,7 @@ The web app stores progress in IndexedDB on your device. It works in desktop bro
 
 ## Android
 
-Open [Saytrail.apk](https://github.com/krakonjac300-pixel/saytrail/releases/latest/download/Saytrail.apk) on Android 8 or later with an up-to-date Android System WebView. This is a signed download outside the Play Store. The release includes a SHA-256 checksum. Uninstalling or clearing storage removes local progress. Android does not share the desktop database.
+Open [Saytrail.apk](https://github.com/bynikomurphy/saytrail/releases/latest/download/Saytrail.apk) on Android 8 or later with an up-to-date Android System WebView. This is a signed download outside the Play Store. The release includes a SHA-256 checksum. Uninstalling or clearing storage removes local progress. Android does not share the desktop database.
 
 If you have the previous preview, install this update over it without uninstalling. Existing Slovenian lesson IDs and bookmarks stay in place. You still need to pass the new weekly checkpoints.
 

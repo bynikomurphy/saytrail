@@ -1,4 +1,4 @@
-const version="a72be46d88bd752d998b50ec8b693c1ff85de0748c765235e82829ed12d8e963"
+const version="2af86562d9cb40a33c0bac037f77347fea59416ca01f00f9ad4436237c257559"
 const files=["app.js","placement.js","assessment.js","reading.js","flags.svg","catalog.js","starters.js","pictures.js","german.js","backup.js","transfer.js","guide.js","dialogues.js","conversation.js","speaking.js","recordings.js","topics.js","library.js","recorder.js","core.js","courses.js","curriculum.js","effects.js","speech.js","path.js","phone.js","scenes.js","slovenian.js","style.css","font.woff2","extended.woff2","logo.svg","pip.svg","coast.svg","icons.svg","logo.png","badge.png","install.js","app.webmanifest","Flags-License.txt","Icons-License.txt","Font-License.txt","LICENSE","index.html","icon.png"]
 // The build supplies the exact asset list and a digest of its contents.
 const prefix = 'saytrail:' + self.registration.scope + ':'
